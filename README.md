@@ -47,9 +47,6 @@ My publications appear under both **Md. Sabir Hossain** and **M. S. Hossain**.
 
 ## 💻 Selected Research & Open-Source Projects
 
-### 🔹 [RAQABA-UR](https://github.com/mdsabirhossain/RAQABA-UR)
-Research code and resources related to human fall detection.
-
 ### 🔹 [PoseFallMSH](https://github.com/mdsabirhossain/PoseFallMSH)
 Pose-based research supporting intelligent fall-detection systems.
 
